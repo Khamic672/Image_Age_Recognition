@@ -9,6 +9,7 @@ from avatar_system.api.upload_limit import UploadLimitMiddleware
 from avatar_system.avatar_mapping.avatar_library import load_avatar_library
 from avatar_system.services.avatar_service import AvatarService
 from avatar_system.services.profile_store import ProfileStore
+from avatar_system.debug_logging import configure_debug_logging
 
 logger = logging.getLogger(__name__)
 
@@ -18,6 +19,7 @@ def create_app(settings=None, extractor_factory=None):
 
     @asynccontextmanager
     async def lifespan(app):
+        configure_debug_logging()
         library, default_id = load_avatar_library(settings.catalog_path)
         extractor = None
         try:

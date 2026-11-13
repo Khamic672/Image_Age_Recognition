@@ -18,7 +18,7 @@ def require_same_origin(request):
 def library(request: Request):
     service = request.app.state.service
     return {"avatars": service.library, "default_avatar_id": service.default_id,
-            "sample_catalog": True}
+            "sample_catalog": False}
 
 
 @router.get("/profile")

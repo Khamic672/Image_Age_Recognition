@@ -1,385 +1,147 @@
 {
-  "default_avatar_id": "fern",
+  "default_avatar_id": "man-01",
   "feature_version": "geometry-v1",
-  "sample_catalog": true,
+  "sample_catalog": false,
   "avatars": [
     {
-      "avatar_id": "fern",
-      "name": "Fern",
-      "category": "neutral",
-      "features": {
-        "face_aspect_ratio": 1.25,
-        "eye_distance_ratio": 0.44,
-        "eye_width_ratio": 0.21,
-        "nose_width_ratio": 0.25,
-        "mouth_width_ratio": 0.4
-      },
-      "asset_path": "avatars/fern.svg",
-      "manual_landmarks": {
-        "10": [
-          100.0,
-          31.5
-        ],
-        "33": [
-          67.5,
-          82.0
-        ],
-        "61": [
-          80.0,
-          126.0
-        ],
-        "98": [
-          87.5,
-          104.0
-        ],
-        "133": [
-          88.5,
-          82.0
-        ],
-        "152": [
-          100.0,
-          156.5
-        ],
-        "234": [
-          50.0,
-          94.0
-        ],
-        "263": [
-          132.5,
-          82.0
-        ],
-        "291": [
-          120.0,
-          126.0
-        ],
-        "327": [
-          112.5,
-          104.0
-        ],
-        "362": [
-          111.5,
-          82.0
-        ],
-        "454": [
-          150.0,
-          94.0
-        ]
-      }
-    },
-    {
-      "avatar_id": "river",
-      "name": "River",
-      "category": "neutral",
-      "features": {
-        "face_aspect_ratio": 1.4,
-        "eye_distance_ratio": 0.46,
-        "eye_width_ratio": 0.22,
-        "nose_width_ratio": 0.23,
-        "mouth_width_ratio": 0.38
-      },
-      "asset_path": "avatars/river.svg",
-      "manual_landmarks": {
-        "10": [
-          100.0,
-          24.0
-        ],
-        "33": [
-          66.0,
-          82.0
-        ],
-        "61": [
-          81.0,
-          126.0
-        ],
-        "98": [
-          88.5,
-          104.0
-        ],
-        "133": [
-          88.0,
-          82.0
-        ],
-        "152": [
-          100.0,
-          164.0
-        ],
-        "234": [
-          50.0,
-          94.0
-        ],
-        "263": [
-          134.0,
-          82.0
-        ],
-        "291": [
-          119.0,
-          126.0
-        ],
-        "327": [
-          111.5,
-          104.0
-        ],
-        "362": [
-          112.0,
-          82.0
-        ],
-        "454": [
-          150.0,
-          94.0
-        ]
-      }
-    },
-    {
-      "avatar_id": "reed",
-      "name": "Reed",
+      "avatar_id": "man-01",
+      "name": "Man 01",
       "category": "masculine",
+      "asset_path": "avatars/man-01.png",
       "features": {
-        "face_aspect_ratio": 1.32,
-        "eye_distance_ratio": 0.43,
-        "eye_width_ratio": 0.2,
-        "nose_width_ratio": 0.27,
-        "mouth_width_ratio": 0.42
+        "face_aspect_ratio": 1.1150078502424654,
+        "eye_distance_ratio": 0.4573312719823825,
+        "eye_width_ratio": 0.22206066885747958,
+        "nose_width_ratio": 0.2645819071600786,
+        "mouth_width_ratio": 0.4452777947178689
       },
-      "asset_path": "avatars/reed.svg",
-      "manual_landmarks": {
-        "10": [
-          100.0,
-          28.0
-        ],
-        "33": [
-          68.5,
-          82.0
-        ],
-        "61": [
-          79.0,
-          126.0
-        ],
-        "98": [
-          86.5,
-          104.0
-        ],
-        "133": [
-          88.5,
-          82.0
-        ],
-        "152": [
-          100.0,
-          160.0
-        ],
-        "234": [
-          50.0,
-          94.0
-        ],
-        "263": [
-          131.5,
-          82.0
-        ],
-        "291": [
-          121.0,
-          126.0
-        ],
-        "327": [
-          113.5,
-          104.0
-        ],
-        "362": [
-          111.5,
-          82.0
-        ],
-        "454": [
-          150.0,
-          94.0
-        ]
-      }
+      "measurement_source": "mediapipe-reference-image"
     },
     {
-      "avatar_id": "ash",
-      "name": "Ash",
+      "avatar_id": "man-02",
+      "name": "Man 02",
       "category": "masculine",
+      "asset_path": "avatars/man-02.png",
       "features": {
-        "face_aspect_ratio": 1.48,
-        "eye_distance_ratio": 0.42,
-        "eye_width_ratio": 0.19,
-        "nose_width_ratio": 0.25,
-        "mouth_width_ratio": 0.36
+        "face_aspect_ratio": 1.3373282415713963,
+        "eye_distance_ratio": 0.45256213316058713,
+        "eye_width_ratio": 0.2287417690894498,
+        "nose_width_ratio": 0.2449532653172893,
+        "mouth_width_ratio": 0.3724416877275426
       },
-      "asset_path": "avatars/ash.svg",
-      "manual_landmarks": {
-        "10": [
-          100.0,
-          20.0
-        ],
-        "33": [
-          69.5,
-          82.0
-        ],
-        "61": [
-          82.0,
-          126.0
-        ],
-        "98": [
-          87.5,
-          104.0
-        ],
-        "133": [
-          88.5,
-          82.0
-        ],
-        "152": [
-          100.0,
-          168.0
-        ],
-        "234": [
-          50.0,
-          94.0
-        ],
-        "263": [
-          130.5,
-          82.0
-        ],
-        "291": [
-          118.0,
-          126.0
-        ],
-        "327": [
-          112.5,
-          104.0
-        ],
-        "362": [
-          111.5,
-          82.0
-        ],
-        "454": [
-          150.0,
-          94.0
-        ]
-      }
+      "measurement_source": "mediapipe-reference-image"
     },
     {
-      "avatar_id": "iris",
-      "name": "Iris",
-      "category": "feminine",
+      "avatar_id": "man-03",
+      "name": "Man 03",
+      "category": "masculine",
+      "asset_path": "avatars/man-03.png",
       "features": {
-        "face_aspect_ratio": 1.3,
-        "eye_distance_ratio": 0.47,
-        "eye_width_ratio": 0.23,
-        "nose_width_ratio": 0.21,
-        "mouth_width_ratio": 0.41
+        "face_aspect_ratio": 1.1417287298605323,
+        "eye_distance_ratio": 0.4427721138699929,
+        "eye_width_ratio": 0.21880899447507965,
+        "nose_width_ratio": 0.24292613800459315,
+        "mouth_width_ratio": 0.3859027799116184
       },
-      "asset_path": "avatars/iris.svg",
-      "manual_landmarks": {
-        "10": [
-          100.0,
-          29.0
-        ],
-        "33": [
-          65.0,
-          82.0
-        ],
-        "61": [
-          79.5,
-          126.0
-        ],
-        "98": [
-          89.5,
-          104.0
-        ],
-        "133": [
-          88.0,
-          82.0
-        ],
-        "152": [
-          100.0,
-          159.0
-        ],
-        "234": [
-          50.0,
-          94.0
-        ],
-        "263": [
-          135.0,
-          82.0
-        ],
-        "291": [
-          120.5,
-          126.0
-        ],
-        "327": [
-          110.5,
-          104.0
-        ],
-        "362": [
-          112.0,
-          82.0
-        ],
-        "454": [
-          150.0,
-          94.0
-        ]
-      }
+      "measurement_source": "mediapipe-reference-image"
     },
     {
-      "avatar_id": "sage",
-      "name": "Sage",
-      "category": "feminine",
+      "avatar_id": "man-04",
+      "name": "Man 04",
+      "category": "masculine",
+      "asset_path": "avatars/man-04.png",
       "features": {
-        "face_aspect_ratio": 1.42,
-        "eye_distance_ratio": 0.45,
-        "eye_width_ratio": 0.21,
-        "nose_width_ratio": 0.22,
-        "mouth_width_ratio": 0.39
+        "face_aspect_ratio": 1.1322515947142553,
+        "eye_distance_ratio": 0.45752790992686043,
+        "eye_width_ratio": 0.21122225463351052,
+        "nose_width_ratio": 0.24081012862247944,
+        "mouth_width_ratio": 0.397843709323574
       },
-      "asset_path": "avatars/sage.svg",
-      "manual_landmarks": {
-        "10": [
-          100.0,
-          23.0
-        ],
-        "33": [
-          67.0,
-          82.0
-        ],
-        "61": [
-          80.5,
-          126.0
-        ],
-        "98": [
-          89.0,
-          104.0
-        ],
-        "133": [
-          88.0,
-          82.0
-        ],
-        "152": [
-          100.0,
-          165.0
-        ],
-        "234": [
-          50.0,
-          94.0
-        ],
-        "263": [
-          133.0,
-          82.0
-        ],
-        "291": [
-          119.5,
-          126.0
-        ],
-        "327": [
-          111.0,
-          104.0
-        ],
-        "362": [
-          112.0,
-          82.0
-        ],
-        "454": [
-          150.0,
-          94.0
-        ]
-      }
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "man-05",
+      "name": "Man 05",
+      "category": "masculine",
+      "asset_path": "avatars/man-05.png",
+      "features": {
+        "face_aspect_ratio": 1.1373824482185446,
+        "eye_distance_ratio": 0.45092480364088383,
+        "eye_width_ratio": 0.2160295842490228,
+        "nose_width_ratio": 0.24486832252195023,
+        "mouth_width_ratio": 0.39673736827546474
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-01",
+      "name": "Woman 01",
+      "category": "feminine",
+      "asset_path": "avatars/woman-01.png",
+      "features": {
+        "face_aspect_ratio": 1.0784966106511304,
+        "eye_distance_ratio": 0.47945490751951225,
+        "eye_width_ratio": 0.22018302708894594,
+        "nose_width_ratio": 0.22737615792397872,
+        "mouth_width_ratio": 0.3065371931897362
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-02",
+      "name": "Woman 02",
+      "category": "feminine",
+      "asset_path": "avatars/woman-02.png",
+      "features": {
+        "face_aspect_ratio": 1.2644951484678406,
+        "eye_distance_ratio": 0.45918426763510706,
+        "eye_width_ratio": 0.2271655050984399,
+        "nose_width_ratio": 0.2504215826574794,
+        "mouth_width_ratio": 0.4136564071536434
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-03",
+      "name": "Woman 03",
+      "category": "feminine",
+      "asset_path": "avatars/woman-03.png",
+      "features": {
+        "face_aspect_ratio": 1.1226445090821715,
+        "eye_distance_ratio": 0.46091856400261666,
+        "eye_width_ratio": 0.21999981628413526,
+        "nose_width_ratio": 0.26172573762532403,
+        "mouth_width_ratio": 0.4290845770099036
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-04",
+      "name": "Woman 04",
+      "category": "feminine",
+      "asset_path": "avatars/woman-04.png",
+      "features": {
+        "face_aspect_ratio": 1.114285233742704,
+        "eye_distance_ratio": 0.47282133771057583,
+        "eye_width_ratio": 0.219948765883677,
+        "nose_width_ratio": 0.22878233279057966,
+        "mouth_width_ratio": 0.3434384251716762
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-05",
+      "name": "Woman 05",
+      "category": "feminine",
+      "asset_path": "avatars/woman-05.png",
+      "features": {
+        "face_aspect_ratio": 1.0823096414291444,
+        "eye_distance_ratio": 0.44269543648153004,
+        "eye_width_ratio": 0.20882917048906938,
+        "nose_width_ratio": 0.2478063962934012,
+        "mouth_width_ratio": 0.38600713645472284
+      },
+      "measurement_source": "mediapipe-reference-image"
     }
   ]
 }

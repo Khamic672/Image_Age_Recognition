@@ -2,6 +2,11 @@ const $ = (id) => document.getElementById(id);
 let avatars = [], selected = null, photoBlob = null, stream = null, previewUrl = null, busy = false;
 let recommended = new Set();
 const tell = (message) => { $('status').textContent = message; };
+$('personalize').addEventListener('click', () => {
+  document.querySelector('.input-panel').hidden = false;
+  $('photo-title').scrollIntoView({behavior: 'smooth', block: 'center'});
+  tell('Upload a photo or take a snapshot to detect your face and find a matching avatar.');
+});
 
 async function api(url, options = {}) {
   const response = await fetch(url, options);

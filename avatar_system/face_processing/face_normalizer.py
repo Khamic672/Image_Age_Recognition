@@ -1,4 +1,5 @@
 import numpy as np
+import logging
 from avatar_system.schemas.face_schema import FaceInputError, Mesh
 from avatar_system.face_processing.dimension_extractor import LANDMARKS
 
@@ -16,6 +17,8 @@ def normalize_face(mesh: Mesh, width: int, height: int, max_yaw=20, max_pitch=20
     rotation = u @ vt
     yaw = np.degrees(np.arctan2(-rotation[2, 0], np.hypot(rotation[0, 0], rotation[1, 0])))
     pitch = np.degrees(np.arctan2(rotation[2, 1], rotation[2, 2]))
+    logging.getLogger(__name__).debug("Step 5: orientation yaw=%.2f pitch=%.2f degrees; limits yaw=%.2f pitch=%.2f",
+                                      yaw, pitch, max_yaw, max_pitch)
     if abs(yaw) > max_yaw or abs(pitch) > max_pitch:
         raise FaceInputError("excessive_rotation", "Look straight at the camera and try again.")
     indices = sorted({i for pair in LANDMARKS.values() for i in pair})
@@ -29,5 +32,7 @@ def normalize_face(mesh: Mesh, width: int, height: int, max_yaw=20, max_pitch=20
     if np.linalg.norm(eye_axis) < 5:
         raise FaceInputError("insufficient_quality", "Move closer and try another photo.")
     angle = np.arctan2(eye_axis[1], eye_axis[0])
+    logging.getLogger(__name__).debug("Step 5: align roll=%.2f degrees; image aspect ratio corrected using %dx%d pixels",
+                                      np.degrees(angle), width, height)
     c, s = np.cos(angle), np.sin(angle)
     return (xy - (left + right) / 2) @ np.array([[c, -s], [s, c]])
