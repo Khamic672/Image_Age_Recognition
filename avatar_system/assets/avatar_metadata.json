@@ -37,7 +37,7 @@
       "category": "masculine",
       "asset_path": "avatars/man-03.png",
       "features": {
-        "face_aspect_ratio": 1.1417287298605323,
+        "face_aspect_ratio": 1.141728729860532,
         "eye_distance_ratio": 0.4427721138699929,
         "eye_width_ratio": 0.21880899447507965,
         "nose_width_ratio": 0.24292613800459315,
@@ -70,6 +70,76 @@
         "eye_width_ratio": 0.2160295842490228,
         "nose_width_ratio": 0.24486832252195023,
         "mouth_width_ratio": 0.39673736827546474
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "man-06",
+      "name": "Man 06",
+      "category": "masculine",
+      "asset_path": "avatars/man-06.png",
+      "features": {
+        "face_aspect_ratio": 1.1362892880410593,
+        "eye_distance_ratio": 0.4405894653815931,
+        "eye_width_ratio": 0.21771390777650437,
+        "nose_width_ratio": 0.268856677400194,
+        "mouth_width_ratio": 0.47278889269579466
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "man-07",
+      "name": "Man 07",
+      "category": "masculine",
+      "asset_path": "avatars/man-07.png",
+      "features": {
+        "face_aspect_ratio": 1.2272591574006988,
+        "eye_distance_ratio": 0.4896679213972847,
+        "eye_width_ratio": 0.2430504957094398,
+        "nose_width_ratio": 0.2445353039508214,
+        "mouth_width_ratio": 0.35730898033411373
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "man-08",
+      "name": "Man 08",
+      "category": "masculine",
+      "asset_path": "avatars/man-08.png",
+      "features": {
+        "face_aspect_ratio": 1.1190993245769199,
+        "eye_distance_ratio": 0.4210058503136574,
+        "eye_width_ratio": 0.19100090285701354,
+        "nose_width_ratio": 0.2572669816766087,
+        "mouth_width_ratio": 0.40380448246617184
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "man-09",
+      "name": "Man 09",
+      "category": "masculine",
+      "asset_path": "avatars/man-09.png",
+      "features": {
+        "face_aspect_ratio": 1.273988402251527,
+        "eye_distance_ratio": 0.4507251248448703,
+        "eye_width_ratio": 0.22335177026288808,
+        "nose_width_ratio": 0.2573927545565724,
+        "mouth_width_ratio": 0.3916789478752609
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "man-10",
+      "name": "Man 10",
+      "category": "masculine",
+      "asset_path": "avatars/man-10.png",
+      "features": {
+        "face_aspect_ratio": 1.0904591047621948,
+        "eye_distance_ratio": 0.4385255753430725,
+        "eye_width_ratio": 0.22257679019667106,
+        "nose_width_ratio": 0.2195582472763303,
+        "mouth_width_ratio": 0.3782805543706739
       },
       "measurement_source": "mediapipe-reference-image"
     },
@@ -140,6 +210,76 @@
         "eye_width_ratio": 0.20882917048906938,
         "nose_width_ratio": 0.2478063962934012,
         "mouth_width_ratio": 0.38600713645472284
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-06",
+      "name": "Woman 06",
+      "category": "feminine",
+      "asset_path": "avatars/woman-06.png",
+      "features": {
+        "face_aspect_ratio": 1.1818614241040821,
+        "eye_distance_ratio": 0.4507833274735331,
+        "eye_width_ratio": 0.2219513608392082,
+        "nose_width_ratio": 0.24473623262577132,
+        "mouth_width_ratio": 0.41760919639063737
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-07",
+      "name": "Woman 07",
+      "category": "feminine",
+      "asset_path": "avatars/woman-07.png",
+      "features": {
+        "face_aspect_ratio": 1.1150646363873613,
+        "eye_distance_ratio": 0.49188706069878024,
+        "eye_width_ratio": 0.22219572458301373,
+        "nose_width_ratio": 0.22829007625072542,
+        "mouth_width_ratio": 0.3788775857840116
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-08",
+      "name": "Woman 08",
+      "category": "feminine",
+      "asset_path": "avatars/woman-08.png",
+      "features": {
+        "face_aspect_ratio": 1.1119410242734677,
+        "eye_distance_ratio": 0.43450502322491646,
+        "eye_width_ratio": 0.20153751755265628,
+        "nose_width_ratio": 0.23314608374598442,
+        "mouth_width_ratio": 0.3721917215944336
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-09",
+      "name": "Woman 09",
+      "category": "feminine",
+      "asset_path": "avatars/woman-09.png",
+      "features": {
+        "face_aspect_ratio": 1.2167098627276631,
+        "eye_distance_ratio": 0.48934785592027236,
+        "eye_width_ratio": 0.22955826025144388,
+        "nose_width_ratio": 0.25601950760294656,
+        "mouth_width_ratio": 0.41243679519750526
+      },
+      "measurement_source": "mediapipe-reference-image"
+    },
+    {
+      "avatar_id": "woman-10",
+      "name": "Woman 10",
+      "category": "feminine",
+      "asset_path": "avatars/woman-10.png",
+      "features": {
+        "face_aspect_ratio": 1.145028937785104,
+        "eye_distance_ratio": 0.42650988311299143,
+        "eye_width_ratio": 0.2066351255365146,
+        "nose_width_ratio": 0.23344308103941527,
+        "mouth_width_ratio": 0.37259034839398064
       },
       "measurement_source": "mediapipe-reference-image"
     }
