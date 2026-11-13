@@ -1,0 +1,385 @@
+{
+  "default_avatar_id": "fern",
+  "feature_version": "geometry-v1",
+  "sample_catalog": true,
+  "avatars": [
+    {
+      "avatar_id": "fern",
+      "name": "Fern",
+      "category": "neutral",
+      "features": {
+        "face_aspect_ratio": 1.25,
+        "eye_distance_ratio": 0.44,
+        "eye_width_ratio": 0.21,
+        "nose_width_ratio": 0.25,
+        "mouth_width_ratio": 0.4
+      },
+      "asset_path": "avatars/fern.svg",
+      "manual_landmarks": {
+        "10": [
+          100.0,
+          31.5
+        ],
+        "33": [
+          67.5,
+          82.0
+        ],
+        "61": [
+          80.0,
+          126.0
+        ],
+        "98": [
+          87.5,
+          104.0
+        ],
+        "133": [
+          88.5,
+          82.0
+        ],
+        "152": [
+          100.0,
+          156.5
+        ],
+        "234": [
+          50.0,
+          94.0
+        ],
+        "263": [
+          132.5,
+          82.0
+        ],
+        "291": [
+          120.0,
+          126.0
+        ],
+        "327": [
+          112.5,
+          104.0
+        ],
+        "362": [
+          111.5,
+          82.0
+        ],
+        "454": [
+          150.0,
+          94.0
+        ]
+      }
+    },
+    {
+      "avatar_id": "river",
+      "name": "River",
+      "category": "neutral",
+      "features": {
+        "face_aspect_ratio": 1.4,
+        "eye_distance_ratio": 0.46,
+        "eye_width_ratio": 0.22,
+        "nose_width_ratio": 0.23,
+        "mouth_width_ratio": 0.38
+      },
+      "asset_path": "avatars/river.svg",
+      "manual_landmarks": {
+        "10": [
+          100.0,
+          24.0
+        ],
+        "33": [
+          66.0,
+          82.0
+        ],
+        "61": [
+          81.0,
+          126.0
+        ],
+        "98": [
+          88.5,
+          104.0
+        ],
+        "133": [
+          88.0,
+          82.0
+        ],
+        "152": [
+          100.0,
+          164.0
+        ],
+        "234": [
+          50.0,
+          94.0
+        ],
+        "263": [
+          134.0,
+          82.0
+        ],
+        "291": [
+          119.0,
+          126.0
+        ],
+        "327": [
+          111.5,
+          104.0
+        ],
+        "362": [
+          112.0,
+          82.0
+        ],
+        "454": [
+          150.0,
+          94.0
+        ]
+      }
+    },
+    {
+      "avatar_id": "reed",
+      "name": "Reed",
+      "category": "masculine",
+      "features": {
+        "face_aspect_ratio": 1.32,
+        "eye_distance_ratio": 0.43,
+        "eye_width_ratio": 0.2,
+        "nose_width_ratio": 0.27,
+        "mouth_width_ratio": 0.42
+      },
+      "asset_path": "avatars/reed.svg",
+      "manual_landmarks": {
+        "10": [
+          100.0,
+          28.0
+        ],
+        "33": [
+          68.5,
+          82.0
+        ],
+        "61": [
+          79.0,
+          126.0
+        ],
+        "98": [
+          86.5,
+          104.0
+        ],
+        "133": [
+          88.5,
+          82.0
+        ],
+        "152": [
+          100.0,
+          160.0
+        ],
+        "234": [
+          50.0,
+          94.0
+        ],
+        "263": [
+          131.5,
+          82.0
+        ],
+        "291": [
+          121.0,
+          126.0
+        ],
+        "327": [
+          113.5,
+          104.0
+        ],
+        "362": [
+          111.5,
+          82.0
+        ],
+        "454": [
+          150.0,
+          94.0
+        ]
+      }
+    },
+    {
+      "avatar_id": "ash",
+      "name": "Ash",
+      "category": "masculine",
+      "features": {
+        "face_aspect_ratio": 1.48,
+        "eye_distance_ratio": 0.42,
+        "eye_width_ratio": 0.19,
+        "nose_width_ratio": 0.25,
+        "mouth_width_ratio": 0.36
+      },
+      "asset_path": "avatars/ash.svg",
+      "manual_landmarks": {
+        "10": [
+          100.0,
+          20.0
+        ],
+        "33": [
+          69.5,
+          82.0
+        ],
+        "61": [
+          82.0,
+          126.0
+        ],
+        "98": [
+          87.5,
+          104.0
+        ],
+        "133": [
+          88.5,
+          82.0
+        ],
+        "152": [
+          100.0,
+          168.0
+        ],
+        "234": [
+          50.0,
+          94.0
+        ],
+        "263": [
+          130.5,
+          82.0
+        ],
+        "291": [
+          118.0,
+          126.0
+        ],
+        "327": [
+          112.5,
+          104.0
+        ],
+        "362": [
+          111.5,
+          82.0
+        ],
+        "454": [
+          150.0,
+          94.0
+        ]
+      }
+    },
+    {
+      "avatar_id": "iris",
+      "name": "Iris",
+      "category": "feminine",
+      "features": {
+        "face_aspect_ratio": 1.3,
+        "eye_distance_ratio": 0.47,
+        "eye_width_ratio": 0.23,
+        "nose_width_ratio": 0.21,
+        "mouth_width_ratio": 0.41
+      },
+      "asset_path": "avatars/iris.svg",
+      "manual_landmarks": {
+        "10": [
+          100.0,
+          29.0
+        ],
+        "33": [
+          65.0,
+          82.0
+        ],
+        "61": [
+          79.5,
+          126.0
+        ],
+        "98": [
+          89.5,
+          104.0
+        ],
+        "133": [
+          88.0,
+          82.0
+        ],
+        "152": [
+          100.0,
+          159.0
+        ],
+        "234": [
+          50.0,
+          94.0
+        ],
+        "263": [
+          135.0,
+          82.0
+        ],
+        "291": [
+          120.5,
+          126.0
+        ],
+        "327": [
+          110.5,
+          104.0
+        ],
+        "362": [
+          112.0,
+          82.0
+        ],
+        "454": [
+          150.0,
+          94.0
+        ]
+      }
+    },
+    {
+      "avatar_id": "sage",
+      "name": "Sage",
+      "category": "feminine",
+      "features": {
+        "face_aspect_ratio": 1.42,
+        "eye_distance_ratio": 0.45,
+        "eye_width_ratio": 0.21,
+        "nose_width_ratio": 0.22,
+        "mouth_width_ratio": 0.39
+      },
+      "asset_path": "avatars/sage.svg",
+      "manual_landmarks": {
+        "10": [
+          100.0,
+          23.0
+        ],
+        "33": [
+          67.0,
+          82.0
+        ],
+        "61": [
+          80.5,
+          126.0
+        ],
+        "98": [
+          89.0,
+          104.0
+        ],
+        "133": [
+          88.0,
+          82.0
+        ],
+        "152": [
+          100.0,
+          165.0
+        ],
+        "234": [
+          50.0,
+          94.0
+        ],
+        "263": [
+          133.0,
+          82.0
+        ],
+        "291": [
+          119.5,
+          126.0
+        ],
+        "327": [
+          111.0,
+          104.0
+        ],
+        "362": [
+          112.0,
+          82.0
+        ],
+        "454": [
+          150.0,
+          94.0
+        ]
+      }
+    }
+  ]
+}

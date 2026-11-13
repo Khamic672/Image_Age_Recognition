@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Avatar Studio</title><link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header><a class="brand" href="/">◉ Avatar Studio</a><span>Your shape. Your choice.</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">A LITTLE MORE YOU</p><h1>Find your familiar face.</h1>
+      <p>Start with a photo, discover a suggested avatar, and make it your own.</p></section>
+    <div class="workspace">
+      <section class="panel input-panel" aria-labelledby="photo-title">
+        <span class="step">01 / PERSONALIZE</span><h2 id="photo-title">Start with a snapshot</h2>
+        <p>A clear, front-facing photo works best. Keep one face in the frame.</p>
+        <div class="photo-area"><div id="photo-placeholder"><span class="face-icon">☺</span><p>A face to start with</p></div>
+          <img id="photo" alt="Your selected photo" hidden><video id="camera" autoplay playsinline muted hidden></video></div>
+        <div class="actions"><label class="button primary" for="upload">Upload photo</label>
+          <input id="upload" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+          <button id="start-camera">Use camera</button><button id="capture" hidden>Take snapshot</button>
+          <button id="stop-camera" hidden>Close camera</button></div>
+        <label class="category-label" for="category">Avatar presentation</label>
+        <select id="category"><option value="">All styles</option value="neutral">Neutral</option>
+          <option value="masculine">Masculine</option><option value="feminine">Feminine</option></select>
+        <button class="button primary full" id="analyze" disabled>Find my avatar <span>↗</span></button>
+        <p class="privacy">Your photo is not retained after processing. Presentation is your choice.</p>
+      </section>
+      <section class="panel result-panel" aria-labelledby="avatar-title">
+        <span class="step">02 / MAKE IT YOURS</span><h2 id="avatar-title">Meet your next avatar</h2>
+        <p id="status" role="status" aria-live="polite">Choose from the gallery, or use a photo for a suggestion.</p>
+        <div class="preview"><span id="suggestion-label">YOUR SELECTION</span><img id="avatar-preview" alt="Selected avatar"><h3 id="avatar-name"></h3></div>
+        <div class="gallery-heading"><h3>Explore the collection</h3><span>Sample avatars</span></div>
+        <div id="gallery" class="gallery" aria-label="Avatar gallery"></div>
+        <div class="actions"><button class="button primary" id="confirm" disabled>Save this avatar</button><button id="skip">Skip for now</button></div>
+        <p class="privacy">Selection is saved to this browser's local profile. Sample matching is experimental.</p>
+      </section>
+    </div>
+    <footer><span>Good to know</span> This is facial shape matching. You always have the final say.</footer>
+  </main>
+</body></html>
