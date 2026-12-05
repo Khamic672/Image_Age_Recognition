@@ -24,6 +24,7 @@ class AnalysisResponse(BaseModel):
     face_detected: bool = False
     avatar_category: Category | None = None
     dimension_map: dict[str, float] = Field(default_factory=dict)
+    grid_overlay: str | None = None
     suggestions: list[Suggestion] = Field(default_factory=list)
     algorithm_version: str = "geometry-v1"
 

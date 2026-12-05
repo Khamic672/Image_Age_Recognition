@@ -37,6 +37,18 @@
         <p class="privacy">Selection is saved to this browser's local profile. Sample matching is experimental.</p>
       </section>
     </div>
+    <section id="processing" class="panel processing" aria-labelledby="processing-title" hidden>
+      <h2 id="processing-title">Image processing</h2>
+      <div class="processing-stages">
+        <figure><figcaption>1. Input image</figcaption><img id="processing-input" alt="Photo submitted for analysis"></figure>
+        <figure><figcaption>2. Grid overlay image</figcaption><img id="processing-grid" alt="Detected face mesh in mint and measurement guides in gold">
+          <dl id="processing-ratios"></dl>
+        </figure>
+        <figure><figcaption>3. Output mapped image</figcaption><img id="processing-output" alt="Top-matched avatar">
+          <p id="processing-match"></p>
+        </figure>
+      </div>
+    </section>
     <footer><span>Good to know</span> This is facial shape matching. You always have the final say.</footer>
   </main>
 </body></html>

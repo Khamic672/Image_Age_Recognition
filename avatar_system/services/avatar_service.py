@@ -1,10 +1,14 @@
+from base64 import b64encode
 import logging
+
+import cv2
+import numpy as np
 from time import perf_counter
 from uuid import uuid4
 from avatar_system.debug_logging import request_id
 from avatar_system.face_processing.face_detector import decode_image, detect_face
 from avatar_system.face_processing.face_normalizer import normalize_face
-from avatar_system.face_processing.dimension_extractor import extract_dimensions
+from avatar_system.face_processing.dimension_extractor import LANDMARKS, extract_dimensions
 from avatar_system.face_processing.gender_classifier import classify_gender
 from avatar_system.avatar_mapping.avatar_library import filter_avatar_category
 from avatar_system.avatar_mapping.avatar_matcher import rank_avatars
@@ -12,6 +16,21 @@ from avatar_system.schemas.avatar_schema import AnalysisResponse, Suggestion
 from avatar_system.schemas.face_schema import FaceInputError
 
 logger = logging.getLogger(__name__)
+
+
+def render_grid_overlay(image, landmarks):
+    from mediapipe.tasks.python.vision.face_landmarker import FaceLandmarksConnections
+
+    height, width = image.shape[:2]
+    pixels = np.rint(landmarks[:, :2] * [width, height]).astype(np.int32)
+    overlay = image.copy()
+    edges = [[edge.start, edge.end] for edge in FaceLandmarksConnections.FACE_LANDMARKS_TESSELATION]
+    cv2.polylines(overlay, pixels[edges], False, (126, 230, 186), 1, cv2.LINE_AA)
+    for start, end in LANDMARKS.values():
+        cv2.line(overlay, pixels[start], pixels[end], (37, 52, 47), 4, cv2.LINE_AA)
+        cv2.line(overlay, pixels[start], pixels[end], (255, 214, 106), 2, cv2.LINE_AA)
+    ok, jpeg = cv2.imencode(".jpg", cv2.cvtColor(overlay, cv2.COLOR_RGB2BGR))
+    return b64encode(jpeg).decode("ascii") if ok else None
 
 
 class AvatarService:
@@ -75,13 +94,17 @@ class AvatarService:
             logger.debug("Step 8: matching candidate_count=%d max_distance=%.4f", len(candidates), self.settings.max_distance)
             ranked = rank_avatars(dimensions, candidates)
             logger.debug("Step 8: ranked_distances=%s", [(item.avatar_id, round(item.distance, 6)) for item in ranked])
+            grid_overlay = render_grid_overlay(image, meshes[0].landmarks)
             if not ranked or ranked[0].distance > self.settings.max_distance:
-                return self.fallback("no_suitable_avatar", "No close match found. Choose an avatar below.", True, category=category)
+                result = self.fallback("no_suitable_avatar", "No close match found. Choose an avatar below.", True, category=category)
+                result.dimension_map = dimensions
+                result.grid_overlay = grid_overlay
+                return result
             logger.debug("Step 9: selected_avatar=%s distance=%.6f suggestion_count=%d",
                          ranked[0].avatar_id, ranked[0].distance, min(3, len(ranked)))
             return AnalysisResponse(status="success", message="Face detected. Face mesh validated and five facial proportions measured. Your suggested avatar is ready; accept it or choose another.",
                                     face_detected=True, avatar_category=category,
-                                    dimension_map=dimensions, suggestions=ranked[:3])
+                                    dimension_map=dimensions, grid_overlay=grid_overlay, suggestions=ranked[:3])
         except FaceInputError as exc:
             return self.fallback(exc.reason, str(exc), detected,
                                  "retry" if exc.reason == "excessive_rotation" else "fallback", category)

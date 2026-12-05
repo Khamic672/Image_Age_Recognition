@@ -58,7 +58,36 @@ function stopCamera() {
   $('photo-placeholder').hidden = !!photoBlob;
 }
 
+function showProcessing(result) {
+  const match = result.status === 'success'
+    ? avatars.find(avatar => avatar.avatar_id === result.suggestions[0]?.avatar_id)
+    : null;
+  $('processing-input').src = previewUrl;
+  $('processing-grid').src = 'data:image/jpeg;base64,' + result.grid_overlay;
+  $('processing-output').hidden = !match;
+  if (match) $('processing-output').src = '/' + match.asset_path;
+  else $('processing-output').removeAttribute('src');
+  $('processing-match').textContent = match ? match.name : 'No close match found.';
+  const labels = {
+    face_aspect_ratio: 'Face height',
+    eye_distance_ratio: 'Eye-center distance',
+    eye_width_ratio: 'Mean eye width',
+    nose_width_ratio: 'Nose width',
+    mouth_width_ratio: 'Mouth width',
+  };
+  $('processing-ratios').replaceChildren();
+  for (const [key, value] of Object.entries(result.dimension_map)) {
+    const term = document.createElement('dt');
+    term.textContent = labels[key] + ' / face width';
+    const ratio = document.createElement('dd');
+    ratio.textContent = value.toFixed(3);
+    $('processing-ratios').append(term, ratio);
+  }
+  $('processing').hidden = false;
+}
+
 function setPhoto(blob) {
+  $('processing').hidden = true;
   stopCamera();
   if (previewUrl) URL.revokeObjectURL(previewUrl);
   photoBlob = blob;
@@ -104,7 +133,9 @@ $('capture').addEventListener('click', () => {
 $('analyze').addEventListener('click', async () => {
   if (!photoBlob || busy) return;
   busy = true;
-  const controls = ['analyze', 'upload', 'start-camera', 'capture', 'category'];
+  stopCamera();
+  $('processing').hidden = true;
+  const controls = ['analyze', 'upload', 'start-camera', 'capture', 'category', 'skip'];
   controls.forEach(id => $(id).disabled = true);
   tell('Looking at facial proportions…');
   const data = new FormData();
@@ -115,6 +146,7 @@ $('analyze').addEventListener('click', async () => {
     recommended = new Set(result.status === 'success' ? result.suggestions.map(s => s.avatar_id) : []);
     renderGallery();
     if (result.suggestions.length) choose(result.suggestions[0].avatar_id);
+    if (result.grid_overlay) showProcessing(result);
     tell(result.message);
   } catch (error) { tell(error.message); }
   finally { busy = false; controls.forEach(id => $(id).disabled = false); }
@@ -128,6 +160,7 @@ $('confirm').addEventListener('click', async () => {
   finally { $('confirm').disabled = false; }
 });
 $('skip').addEventListener('click', () => {
+  $('processing').hidden = true;
   stopCamera();
   photoBlob = null;
   if (previewUrl) URL.revokeObjectURL(previewUrl);
